@@ -8,6 +8,8 @@
   <br>
   Sou Técnico em Informática e atualmente cursando Análise e Desenvolvimento de Sistemas pelo IFPR <br>
 
+  <img width="682" height="384" alt="599d0d9ed46bee9838cf52f59c0ee0fb" src="https://github.com/user-attachments/assets/b0f628f0-a697-45aa-b9cf-f36456dced49" />
+
   <strong>O que eu estou estudando?<strong/>
   - Lógica de Programação, LeetCode e C
   - Explorando programação competitiva em C++
@@ -48,8 +50,6 @@
 </div>
 
 <br>
-
-<img width="682" height="384" alt="599d0d9ed46bee9838cf52f59c0ee0fb" src="https://github.com/user-attachments/assets/b0f628f0-a697-45aa-b9cf-f36456dced49" />
 
 ###
 
