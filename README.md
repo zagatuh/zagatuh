@@ -49,8 +49,6 @@
   </a>
 </div>
 
-<br>
-
 ###
 
 <br clear="both">
