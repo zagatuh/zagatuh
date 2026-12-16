@@ -12,9 +12,10 @@
 
   <strong>O que eu estou estudando?<strong/>
   - Lógica de Programação, LeetCode e C
-  - Explorando programação competitiva em C++
+  - Java, Spring Boot, Banco de Dados
   - Estruturas de Dados e Algoritmos
   - Serviços Web
+  - Pipeline CI/CD
 
 </p>
 
