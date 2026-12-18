@@ -15,7 +15,6 @@
   - Java, Spring Boot, Banco de Dados
   - Estruturas de Dados e Algoritmos
   - Serviços Web
-  - Pipeline CI/CD
 
 </p>
 
