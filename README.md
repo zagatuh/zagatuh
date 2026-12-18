@@ -13,10 +13,10 @@
  
   <h3><strong>O que eu estou estudando?<strong/></h3>
 <p>
-  - Lógica de Programação, LeetCode e C
-  - Java, Spring Boot, Banco de Dados
-  - Estruturas de Dados e Algoritmos
-  - Serviços Web
+  - Lógica de Programação, LeetCode e C <br>
+  - Java, Spring Boot, Banco de Dados <br>
+  - Estruturas de Dados e Algoritmos <br>
+  - Serviços Web <br>
 </p>
 
 ###
