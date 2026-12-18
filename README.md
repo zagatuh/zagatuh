@@ -10,7 +10,7 @@
   <br>
   <img width="682" height="384" alt="599d0d9ed46bee9838cf52f59c0ee0fb" src="https://github.com/user-attachments/assets/b0f628f0-a697-45aa-b9cf-f36456dced49" />
 
-  <strong>O que eu estou estudando?<strong/>
+  <h3><strong>O que eu estou estudando?<strong/></h3>
   - Lógica de Programação, LeetCode e C
   - Java, Spring Boot, Banco de Dados
   - Estruturas de Dados e Algoritmos
